@@ -11,3 +11,4 @@
 |Successful transaction| Program is successful in adding Money Brought transactions |Program returns the message **Successful in adding transaction...**|||
 |Unsuccessful transaction| Program fails in adding Money Brought transactions |Error message appears **Error in adding transaction for donor first name and donor last name**|||
 |Unsuccessful open database| Program fails in opening database |Error message appears **Error connecting to database with the following parameters:Host,User name,Database name**|||
+|Successful open database| Program can open database based on **host,user name ,password,database name**  |program connects to database and outputs the SQL object name**|||
