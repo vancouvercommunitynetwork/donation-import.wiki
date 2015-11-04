@@ -1,4 +1,4 @@
-Open the email-sign-up-for-individuals.html on a browser and using these following test cases to test the form validation.    
+ 
    
 | Test Data   |      Descriptions      |  Expected Result |Pass/Fail|Comments|
 |--------------|----------------------|----------------|:-------:|-------------|
