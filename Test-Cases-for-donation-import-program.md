@@ -8,4 +8,4 @@
 |donor without previous record|If donor does not exist using **last name, first name and street address**|Program create donor information from csv file: **Donor First Name, Donor Last Name, Donor Address 1, Donor City, Donor Province, Donor Postal/Zip Code**|||
 |donor with previous record| donor has already a record in the database matching **last name, first name and street address**|Program returns the **ID#** |||
 |donor with multiple record| donor has multiple records in the database|Program returns the **ID#** matching **last name, first name and street address**|||
-
+|Successful transaction| Program is successful in adding Money Brought transactions |Program returns the message **Successful in adding transaction...**|||
