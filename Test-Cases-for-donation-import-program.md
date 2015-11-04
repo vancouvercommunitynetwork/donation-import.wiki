@@ -11,4 +11,4 @@
 |Correct **donor ID** and **donor Details** in **CSV** file| Program is successful in adding Money Brought transaction for a donor|Program returns the message **Successful in adding transaction...**|||
 |Incorrect **donor ID** or **donor Details** in **CSV** file| Program fails in adding Money Brought transaction for a donor |Error message appears **Error in adding transaction for donor first name and donor last name**|||
 |Incorrect **database information**| Program fails in opening database |Error message appears **Error connecting to database with the following parameters:Host,User name,Database name**|||
-|correct **database information**| Program can open database based on **host,user name ,password,database name**  |program connects to database and outputs the SQL object name**|||
+|correct **database information**| Program can open database based on **host,user name ,password,database name**  |program connects to database and outputs the SQL object name|||
