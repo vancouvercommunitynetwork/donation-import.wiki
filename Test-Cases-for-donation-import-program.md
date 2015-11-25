@@ -1,6 +1,6 @@
 
 | Test Data| Descriptions|Function Name|Expected Result|Pass/Fail|Comments|
-|---------|----------------------|-------------|--------------------- |---------|-----------|
+|---------|------------------|-------------|--------------- |---------|-----------|
 |Wrong **CSV** file name|program can't open or read **CSV** file or file doesn't exist|csvFile.openCsvFile |returns False|||
 |Correct **CSV** file name|**CSV** file name is correct and exists|program opens **CSV** file to read records ||||
 |No Connection To database|There is not any connection to database |Error message is changed to **No database connection yet...**||||
