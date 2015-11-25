@@ -1,14 +1,14 @@
 
 |Test Data|Descriptions|Function Name|Expected Result|Pass/ Fail|Comments|
 |---------|-----|-----|----|---------|------|
-|Wrong **CSV** file name|program can't open or read **CSV** file or file doesn't exist|csvFile .openCsvFile |returns False|||
+|Wrong **CSV** file name|program can't open or read **CSV** file or file doesn't exist|csvFile .open CsvFile |returns False|||
 |Wrong **CSV** file name|program can't open or read **CSV** file or file doesn't exist|main. execute Add Transaction |returns False|||
-|Correct **CSV** file name|**CSV** file name is correct and exists|csvFile. openCsvFile |returns True|||
-|Incorrect **database information**| Program fails in opening database with parameters **Host,User name,Database name** |database .connectTo DB|returns False|||
-|No Connection To database|There is not any connection to database |database. add Transaction ToDatabase|returns False|||
-|correct **Database Information** and **Donor Details** | Program can open database,get donor ID and add transaction details|database. addTransaction ToDatabase|retuens True||
-|Donor with previous record| donor has already a record in the database matching **last name, first name and street address**|database. getDonorID|Returns the **ID#** of the donor|||
-|Donor with multiple record| donor has multiple records in the database|database. getDonorID|returns False|||
+|Correct **CSV** file name|**CSV** file name is correct and exists|csvFile. open CsvFile |returns True|||
+|Incorrect **database information**| Program fails in opening database with parameters **Host,User name,Database name** |database .connect To DB|returns False|||
+|No Connection To database|There is not any connection to database |database. add Transaction To Database|returns False|||
+|correct **Database Information** and **Donor Details** | Program can open database,get donor ID and add transaction details|database. add Transaction To Database|retuens True||
+|Donor with previous record| donor has already a record in the database matching **last name, first name and street address**|database. get Donor ID|Returns the **ID#** of the donor|||
+|Donor with multiple record| donor has multiple records in the database|database. get Donor ID|returns False|||
 |Donor without previous record|donor does not exist in the database using **last name, first name and  Address**|database. get Donor ID|returns False|||
 |Donor without previous record|donor does not exist in the database using **last name, first name and  Address**|database. create Donor|Program returns the Donor **ID#**|||
 |Correct **donor ID** and **donor Details** in **CSV** file|Program add the transaction details to Money Brought transaction for a donor|database. add Transaction Details|returns True|||
