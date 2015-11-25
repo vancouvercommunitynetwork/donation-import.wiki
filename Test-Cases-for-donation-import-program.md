@@ -7,6 +7,7 @@
 |Incorrect **database information**| Program fails in opening database with parameters **Host,User name,Database name** |database .connect To DB|returns False|||
 |No Connection To database|There is not any connection to database |database. add Transaction To Database|returns False|||
 |correct **Database Information** and **Donor Details** | Program can open database,get donor ID and add transaction details|database. add Transaction To Database|retuens True||
+|Incorrect **donor ID** or **donor Details** in **CSV** file |Error in adding Transaction details to Database|database. add Transaction To Database|retuens False||
 |Donor with previous record| donor has already a record in the database matching **last name, first name and street address**|database. get Donor ID|Returns the **ID#** of the donor|||
 |Donor with multiple record| donor has multiple records in the database|database. get Donor ID|returns False|||
 |Donor without previous record|donor does not exist in the database using **last name, first name and  Address**|database. get Donor ID|returns False|||
