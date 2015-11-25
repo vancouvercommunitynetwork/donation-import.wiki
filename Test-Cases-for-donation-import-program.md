@@ -1,5 +1,5 @@
 
-|Test Data|Descriptions|Function Name|Expected Result|Pass/Fail|Comments|
+|Test Data|Descriptions|Function Name|Expected Result|Pass/ Fail|Comments|
 |---------|-----|-----|----|---------|------|
 |Wrong **CSV** file name|program can't open or read **CSV** file or file doesn't exist|csvFile .openCsvFile |returns False|||
 |Wrong **CSV** file name|program can't open or read **CSV** file or file doesn't exist|main. execute Add Transaction |returns False|||
