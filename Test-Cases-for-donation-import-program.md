@@ -1,6 +1,6 @@
 
 |Test Data|Descriptions|Function Name|Expected Result|Pass/Fail|Comments|
-|---------|-----|-------------|----|---------|------|
+|---------|-----|-----|----|---------|------|
 |Wrong **CSV** file name|program can't open or read **CSV** file or file doesn't exist|csvFile.openCsvFile |returns False|||
 |Wrong **CSV** file name|program can't open or read **CSV** file or file doesn't exist|main.executeAddTransaction |returns False|||
 |Correct **CSV** file name|**CSV** file name is correct and exists|csvFile.openCsvFile |returns True|||
